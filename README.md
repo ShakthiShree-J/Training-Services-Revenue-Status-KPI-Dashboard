@@ -34,7 +34,6 @@
 <body>
   <h1>Training Services – Revenue, Order &amp; Status KPIs</h1>
   <p><strong>GitHub Repository:</strong> <code>Training-Services-Revenue-Status-KPI-Dashboard</code></p>
-  <p><strong>Source File:</strong> Power BI Practical 2 (Page 1 of 1)</p>
 
   <div class="card">
     <h2>Project Overview</h2>
